@@ -1,0 +1,28 @@
+:root { --primary: #2c3e50; --gold: #f1c40f; --success: #27ae60; --danger: #e74c3c; }
+body { font-family: 'Poppins', sans-serif; margin: 0; background: #f0f2f5; transition: 0.5s; }
+.hidden { display: none !important; }
+
+
+.stat-card { background: white; border-radius: 15px; padding: 20px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; }
+.stat-card:hover { transform: translateY(-5px); }
+
+
+.task-item { display: flex; justify-content: space-between; align-items: center; background: white; padding: 15px; margin-bottom: 10px; border-radius: 10px; animation: slideIn 0.3s ease; }
+@keyframes slideIn { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: translateX(0); } }
+
+
+#celebration {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8); z-index: 1000; color: gold;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-size: 40px; text-align: center; font-weight: bold;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f0f2f5;
+    transition: 0.5s;
+    /* Ka saar display: flex; waayo isagaa About-ka yareynaya */
+    display: block; 
+}
